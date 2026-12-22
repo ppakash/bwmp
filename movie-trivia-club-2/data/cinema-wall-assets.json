@@ -1,0 +1,33 @@
+{
+  "note": "Original fictional vintage screen-print illustrations created for The Movie Trivia Club. No real actors, movie characters, film frames or existing posters are depicted. Numbered review markers have been replaced with a decorative star seal in the production assets.",
+  "license": "Original project artwork generated for this project. No third-party movie artwork used. Final commercial use should still receive a standard rights review.",
+  "assets": [
+    {"file":"/cinema-wall/cinema-01.webp","title":"Classical dancer","description":"A fictional dancer in a flowing classical pose"},
+    {"file":"/cinema-wall/cinema-02.webp","title":"Vintage film projector","description":"An old projector casting a beam of light"},
+    {"file":"/cinema-wall/cinema-03.webp","title":"Steam locomotive","description":"A train crossing a grand stone bridge"},
+    {"file":"/cinema-wall/cinema-04.webp","title":"Romantic couple","description":"Two fictional silhouettes sharing a cinematic moment"},
+    {"file":"/cinema-wall/cinema-05.webp","title":"Clapperboard","description":"A classic film clapperboard"},
+    {"file":"/cinema-wall/cinema-06.webp","title":"Indian palace","description":"A palace reflected in still water"},
+    {"file":"/cinema-wall/cinema-07.webp","title":"Expressive eyes","description":"A dramatic close-up of expressive eyes"},
+    {"file":"/cinema-wall/cinema-08.webp","title":"Popcorn","description":"A striped tub overflowing with popcorn"},
+    {"file":"/cinema-wall/cinema-09.webp","title":"Woman with a rose","description":"A fictional woman holding a red rose"},
+    {"file":"/cinema-wall/cinema-10.webp","title":"Film reel","description":"A pair of classic cinema reels"},
+    {"file":"/cinema-wall/cinema-11.webp","title":"Kite","description":"A colourful kite above a city skyline"},
+    {"file":"/cinema-wall/cinema-12.webp","title":"Scooter couple","description":"A fictional couple riding a vintage scooter"},
+    {"file":"/cinema-wall/cinema-13.webp","title":"Moonlit balcony","description":"A flower-covered balcony beneath a full moon"},
+    {"file":"/cinema-wall/cinema-14.webp","title":"Admit one ticket","description":"A vintage cinema admission ticket"},
+    {"file":"/cinema-wall/cinema-15.webp","title":"Expressive performer","description":"A fictional performer looking towards the light"},
+    {"file":"/cinema-wall/cinema-16.webp","title":"Gramophone","description":"A vintage gramophone and vinyl record"},
+    {"file":"/cinema-wall/cinema-17.webp","title":"Mountain landscape","description":"A dramatic mountain range and forest"},
+    {"file":"/cinema-wall/cinema-18.webp","title":"Monsoon evening","description":"A lone figure beneath an umbrella in the rain"},
+    {"file":"/cinema-wall/cinema-19.webp","title":"Anonymous caricature","description":"A fictional expressive character in sunglasses"},
+    {"file":"/cinema-wall/cinema-20.webp","title":"Chai glasses","description":"Two steaming glasses of Indian chai"},
+    {"file":"/cinema-wall/cinema-21.webp","title":"Folk dance and drum","description":"A festive folk dance accompanied by a drum"},
+    {"file":"/cinema-wall/cinema-22.webp","title":"Curtained window","description":"An old window with flowing curtains"},
+    {"file":"/cinema-wall/cinema-23.webp","title":"Cinema marquee","description":"A glowing vintage cinema sign"},
+    {"file":"/cinema-wall/cinema-24.webp","title":"Books and sunglasses","description":"A stack of books and a pair of sunglasses"},
+    {"file":"/cinema-wall/cinema-25.webp","title":"Flowers","description":"A cluster of flowers and leaves"},
+    {"file":"/cinema-wall/cinema-26.webp","title":"Couple in the park","description":"A fictional couple sitting together on a park bench"},
+    {"file":"/cinema-wall/cinema-27.webp","title":"Classical dance","description":"A fictional classical dancer in a dramatic pose"}
+  ]
+}
